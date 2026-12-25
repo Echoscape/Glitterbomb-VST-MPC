@@ -1,0 +1,17 @@
+{
+  "name": "Glitter Bomb",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "EgBm",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/glitter-bomb-arm32.so",
+  "file64": "VST/glitter-bomb-arm64.so",
+  "description": "Glitter Bomb: a lane-sequenced glitch multi-effect that plays Glitch 2 presets (.g2prg / .g2bnk).",
+  "author": "ECHOSCAPE",
+  "url": "https://www.thumpermusic.us/",
+  "license": "MIT"
+}

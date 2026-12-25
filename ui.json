@@ -1,0 +1,834 @@
+{
+ "kit": {
+  "theme": "cyan",
+  "accent": "ffff4fd8"
+ },
+ "qlinkGroups": "rows",
+ "pages": [
+  {
+   "name": "Modulate",
+   "controls": [
+    {
+     "param": "Mod Freq",
+     "widget": "knob"
+    },
+    {
+     "param": "Mod Depth",
+     "widget": "knob"
+    },
+    {
+     "param": "Mod Osc",
+     "widget": "knob"
+    },
+    {
+     "param": "Mod FM",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Mod Attack",
+     "widget": "knob"
+    },
+    {
+     "param": "Mod Release",
+     "widget": "knob"
+    },
+    {
+     "param": "Mod Spread",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Mod Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Mod Pan",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Mod Vol",
+     "widget": "knob"
+    },
+    {
+     "param": "Mod Filter",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Mod Cutoff",
+     "widget": "knob"
+    },
+    {
+     "param": "Mod Reso",
+     "widget": "knob"
+    },
+    {
+     "param": "Mod Mute",
+     "widget": "switch"
+    },
+    {
+     "param": "Mod Tie",
+     "widget": "switch"
+    },
+    {
+     "param": "Mod Density",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "TapeStop",
+   "controls": [
+    {
+     "param": "Tape Slow",
+     "widget": "knob"
+    },
+    {
+     "param": "Tape Speed Up",
+     "widget": "knob"
+    },
+    {
+     "param": "Tape Timing",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Tape Mode",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Tape Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Tape Pan",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Tape Vol",
+     "widget": "knob"
+    },
+    {
+     "param": "Tape Filter",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Tape Cutoff",
+     "widget": "knob"
+    },
+    {
+     "param": "Tape Reso",
+     "widget": "knob"
+    },
+    {
+     "param": "Tape Mute",
+     "widget": "switch"
+    },
+    {
+     "param": "Tape Tie",
+     "widget": "switch"
+    },
+    {
+     "param": "Tape Density",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "Retrig",
+   "controls": [
+    {
+     "param": "Retr Timing",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Retr Start Spd",
+     "widget": "knob"
+    },
+    {
+     "param": "Retr End Spd",
+     "widget": "knob"
+    },
+    {
+     "param": "Retr Transit",
+     "widget": "knob"
+    },
+    {
+     "param": "Retr Decay",
+     "widget": "knob"
+    },
+    {
+     "param": "Retr Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Retr Pan",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Retr Vol",
+     "widget": "knob"
+    },
+    {
+     "param": "Retr Filter",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Retr Cutoff",
+     "widget": "knob"
+    },
+    {
+     "param": "Retr Reso",
+     "widget": "knob"
+    },
+    {
+     "param": "Retr Mute",
+     "widget": "switch"
+    },
+    {
+     "param": "Retr Tie",
+     "widget": "switch"
+    },
+    {
+     "param": "Retr Density",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "Reverse",
+   "controls": [
+    {
+     "param": "Rev Time",
+     "widget": "knob"
+    },
+    {
+     "param": "Rev Timing",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Rev Point A",
+     "widget": "knob"
+    },
+    {
+     "param": "Rev Point B",
+     "widget": "knob"
+    },
+    {
+     "param": "Rev Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Rev Pan",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Rev Vol",
+     "widget": "knob"
+    },
+    {
+     "param": "Rev Filter",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Rev Cutoff",
+     "widget": "knob"
+    },
+    {
+     "param": "Rev Reso",
+     "widget": "knob"
+    },
+    {
+     "param": "Rev Mute",
+     "widget": "switch"
+    },
+    {
+     "param": "Rev Tie",
+     "widget": "switch"
+    },
+    {
+     "param": "Rev Density",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "Stretch",
+   "controls": [
+    {
+     "param": "Str Speed",
+     "widget": "knob"
+    },
+    {
+     "param": "Str Grain",
+     "widget": "knob"
+    },
+    {
+     "param": "Str Smooth",
+     "widget": "knob"
+    },
+    {
+     "param": "Str Mod Amt",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Str Attack",
+     "widget": "knob"
+    },
+    {
+     "param": "Str Release",
+     "widget": "knob"
+    },
+    {
+     "param": "Str Jitter",
+     "widget": "knob"
+    },
+    {
+     "param": "Str Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Str Pan",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Str Vol",
+     "widget": "knob"
+    },
+    {
+     "param": "Str Filter",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Str Cutoff",
+     "widget": "knob"
+    },
+    {
+     "param": "Str Reso",
+     "widget": "knob"
+    },
+    {
+     "param": "Str Mute",
+     "widget": "switch"
+    },
+    {
+     "param": "Str Tie",
+     "widget": "switch"
+    },
+    {
+     "param": "Str Density",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "Lofi",
+   "controls": [
+    {
+     "param": "Lofi Rate",
+     "widget": "knob"
+    },
+    {
+     "param": "Lofi Bits",
+     "widget": "knob"
+    },
+    {
+     "param": "Lofi Mode",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Lofi FM",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Lofi Attack",
+     "widget": "knob"
+    },
+    {
+     "param": "Lofi Release",
+     "widget": "knob"
+    },
+    {
+     "param": "Lofi Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Lofi Pan",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Lofi Vol",
+     "widget": "knob"
+    },
+    {
+     "param": "Lofi Filter",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Lofi Cutoff",
+     "widget": "knob"
+    },
+    {
+     "param": "Lofi Reso",
+     "widget": "knob"
+    },
+    {
+     "param": "Lofi Mute",
+     "widget": "switch"
+    },
+    {
+     "param": "Lofi Tie",
+     "widget": "switch"
+    },
+    {
+     "param": "Lofi Density",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "Distort",
+   "controls": [
+    {
+     "param": "Dist Mode",
+     "widget": "knob"
+    },
+    {
+     "param": "Dist Drive",
+     "widget": "knob"
+    },
+    {
+     "param": "Dist Tone",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Dist Wet",
+     "widget": "knob"
+    },
+    {
+     "param": "Dist Dry",
+     "widget": "knob"
+    },
+    {
+     "param": "Dist Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Dist Pan",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Dist Vol",
+     "widget": "knob"
+    },
+    {
+     "param": "Dist Filter",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Dist Cutoff",
+     "widget": "knob"
+    },
+    {
+     "param": "Dist Reso",
+     "widget": "knob"
+    },
+    {
+     "param": "Dist Mute",
+     "widget": "switch"
+    },
+    {
+     "param": "Dist Tie",
+     "widget": "switch"
+    },
+    {
+     "param": "Dist Density",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "Gater",
+   "controls": [
+    {
+     "param": "Gate Smooth",
+     "widget": "knob"
+    },
+    {
+     "param": "Gate Step",
+     "widget": "knob"
+    },
+    {
+     "param": "Gate Timing",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Gate Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Gate Pan",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Gate Vol",
+     "widget": "knob"
+    },
+    {
+     "param": "Gate Filter",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Gate Cutoff",
+     "widget": "knob"
+    },
+    {
+     "param": "Gate Reso",
+     "widget": "knob"
+    },
+    {
+     "param": "Gate Mute",
+     "widget": "switch"
+    },
+    {
+     "param": "Gate Tie",
+     "widget": "switch"
+    },
+    {
+     "param": "Gate Density",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "Delay",
+   "controls": [
+    {
+     "param": "Dly Time",
+     "widget": "knob"
+    },
+    {
+     "param": "Dly Timing",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Dly Slew",
+     "widget": "knob"
+    },
+    {
+     "param": "Dly Spread",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Dly Send",
+     "widget": "knob"
+    },
+    {
+     "param": "Dly Fdbk",
+     "widget": "knob"
+    },
+    {
+     "param": "Dly Return",
+     "widget": "knob"
+    },
+    {
+     "param": "Dly Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Dly Pan",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Dly Vol",
+     "widget": "knob"
+    },
+    {
+     "param": "Dly Filter",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Dly Cutoff",
+     "widget": "knob"
+    },
+    {
+     "param": "Dly Reso",
+     "widget": "knob"
+    },
+    {
+     "param": "Dly Mute",
+     "widget": "switch"
+    },
+    {
+     "param": "Dly Tie",
+     "widget": "switch"
+    },
+    {
+     "param": "Dly Density",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "Shuffle",
+   "controls": [
+    {
+     "param": "Shuf Timing",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Shuf Min",
+     "widget": "knob"
+    },
+    {
+     "param": "Shuf Max",
+     "widget": "knob"
+    },
+    {
+     "param": "Shuf Range",
+     "widget": "knob"
+    },
+    {
+     "param": "Shuf Shuffle",
+     "widget": "knob"
+    },
+    {
+     "param": "Shuf Repeat",
+     "widget": "knob"
+    },
+    {
+     "param": "Shuf Reverse",
+     "widget": "knob"
+    },
+    {
+     "param": "Shuf Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Shuf Pan",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Shuf Vol",
+     "widget": "knob"
+    },
+    {
+     "param": "Shuf Filter",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Shuf Cutoff",
+     "widget": "knob"
+    },
+    {
+     "param": "Shuf Reso",
+     "widget": "knob"
+    },
+    {
+     "param": "Shuf Mute",
+     "widget": "switch"
+    },
+    {
+     "param": "Shuf Tie",
+     "widget": "switch"
+    },
+    {
+     "param": "Shuf Density",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "Random",
+   "controls": [
+    {
+     "param": "Mod Weight",
+     "widget": "knob"
+    },
+    {
+     "param": "Tape Weight",
+     "widget": "knob"
+    },
+    {
+     "param": "Retr Weight",
+     "widget": "knob"
+    },
+    {
+     "param": "Rev Weight",
+     "widget": "knob"
+    },
+    {
+     "param": "Str Weight",
+     "widget": "knob"
+    },
+    {
+     "param": "Lofi Weight",
+     "widget": "knob"
+    },
+    {
+     "param": "Dist Weight",
+     "widget": "knob"
+    },
+    {
+     "param": "Gate Weight",
+     "widget": "knob"
+    },
+    {
+     "param": "Dly Weight",
+     "widget": "knob"
+    },
+    {
+     "param": "Shuf Weight",
+     "widget": "knob"
+    },
+    {
+     "param": "Rnd Mute",
+     "widget": "switch"
+    },
+    {
+     "param": "Rnd Tie",
+     "widget": "switch"
+    },
+    {
+     "param": "Rnd Density",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "PRESET",
+   "controls": [
+    {
+     "param": "Bank",
+     "widget": "knob"
+    },
+    {
+     "param": "Program",
+     "widget": "knob"
+    },
+    {
+     "param": "Scene",
+     "widget": "knob"
+    },
+    {
+     "param": "Beats",
+     "widget": "knob"
+    },
+    {
+     "param": "Steps/Beat",
+     "widget": "knob"
+    },
+    {
+     "param": "Master Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Master Pan",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Master Vol",
+     "widget": "knob"
+    },
+    {
+     "param": "Soft Clip",
+     "widget": "switch"
+    },
+    {
+     "param": "Output",
+     "widget": "knob"
+    },
+    {
+     "widget": "text",
+     "text": "ECHOSCAPE"
+    }
+   ]
+  },
+  {
+   "name": "MUTES",
+   "controls": [
+    {
+     "param": "Rnd Mute",
+     "widget": "switch"
+    },
+    {
+     "param": "Mod Mute",
+     "widget": "switch"
+    },
+    {
+     "param": "Tape Mute",
+     "widget": "switch"
+    },
+    {
+     "param": "Retr Mute",
+     "widget": "switch"
+    },
+    {
+     "param": "Rev Mute",
+     "widget": "switch"
+    },
+    {
+     "param": "Str Mute",
+     "widget": "switch"
+    },
+    {
+     "param": "Lofi Mute",
+     "widget": "switch"
+    },
+    {
+     "param": "Dist Mute",
+     "widget": "switch"
+    },
+    {
+     "param": "Gate Mute",
+     "widget": "switch"
+    },
+    {
+     "param": "Dly Mute",
+     "widget": "switch"
+    },
+    {
+     "param": "Shuf Mute",
+     "widget": "switch"
+    }
+   ]
+  }
+ ],
+ "style": {
+  "background": "ff120a1f",
+  "text": "fff6eeff",
+  "muted": "ff8f7cab"
+ }
+}
